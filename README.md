@@ -1,7 +1,7 @@
 # mcp-qris
 
 <!-- ezk:badges -->
-[![npm](https://img.shields.io/npm/v/mcp-qris?color=c2410c)](https://www.npmjs.com/package/mcp-qris) [![CI](https://github.com/EzkielynaGroup/mcp-qris/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/mcp-qris/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fmcp--qris-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/mcp-qris) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/mcp-qris?color=c2410c)](https://www.npmjs.com/package/mcp-qris) [![CI](https://github.com/EzkielynaGroup/mcp-qris/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/mcp-qris/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fmcp--qris-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/mcp-qris) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
 <!-- /ezk:badges -->
 
 An offline [MCP](https://modelcontextprotocol.io) server that lets your AI assistant **read, check and prepare QRIS payment codes** (Indonesia's national QR standard, built on EMVCo Merchant-Presented Mode). No API key, no network, no dependencies.
